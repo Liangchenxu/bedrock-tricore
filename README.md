@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Bedrock-TriCore (<code>bedrock-tricore</code> v1.6.4)</h1>
+  <h1>Bedrock-TriCore (<code>bedrock-tricore</code> v1.6.5)</h1>
   <h3><i>An Attention-Free, Constant-State O(1) Sequence Operator with Causal Delta-Rule Fast Weights and Latent Multi-Hop Chaining</i></h3>
   <p><b>恒定状态 O(1) 无注意力序列算子：因果 Delta 规则快权重、突触资格迹与隐空间多跳循环</b></p>
 
@@ -7,7 +7,7 @@
     <a href="#part-i-english-flagship-specification"><b>English Flagship Specification (Full)</b></a> •
     <a href="#part-ii-中文旗舰技术白皮书完整版"><b>中文旗舰技术白皮书（完整版）</b></a> •
     <a href="#part-iii-complete-historical-evolution-ledger-v4--v13"><b>Historical Evolution Ledger (V4 → V13)</b></a> •
-    <a href="#release-164"><b>Release 1.6.4 Notes</b></a> •
+    <a href="#release-165"><b>Release 1.6.5 Notes</b></a> •
     <a href="https://github.com/Liangchenxu/bedrock-tricore/blob/main/docs/versions/INDEX.md"><b>Version Vault</b></a>
   </p>
 </div>
@@ -33,6 +33,12 @@
 > **Formula rendering.** The eight core equation sets are published as 300-DPI Computer Modern PNGs embedded from this repository, so GitHub and PyPI render them identically; PyPI does not support LaTeX or MathJax. Every other formula is written in plain Unicode text.
 >
 > **公式渲染。** 八组核心公式以 300 DPI Computer Modern 高清 PNG 内嵌自本仓库，确保 GitHub 与 PyPI 渲染完全一致；PyPI 不支持 LaTeX 或 MathJax。其余公式均以纯 Unicode 文本书写。
+
+<a id="release-165"></a>
+
+> **Release 1.6.5.** Metadata-only patch: removes an unintended external affiliation suffix from the package author metadata and documentation. No model, API, benchmark, or numerical result changed. Published by the automated PyPI/GitHub Release workflow.
+>
+> **1.6.5 发布说明。** 仅元数据修正：移除包作者元数据与文档中误加的外部组织归属后缀；模型、API、基准与数值结果均未改变。由自动化 PyPI/GitHub Release 流水线发布。
 
 > **Release 1.6.4.** Adds stateful chunked prefill (`forward_chunked`), FP32/BF16 17 KiB state snapshots with SHA-256, chunked `generate()` prefill, and the official `bedrock-tricore` CLI. Adds `docs/versions/` release vault; 14 tests pass. No benchmark result changed; V4–V13 historical records remain intact.
 >
@@ -105,7 +111,7 @@ Snapshot schema:
 ### Official CLI
 
 ```bash
-pip install -U bedrock-tricore==1.6.4
+pip install -U bedrock-tricore==1.6.5
 
 bedrock-tricore info
 bedrock-tricore verify
@@ -142,7 +148,7 @@ python -m tricore verify
 
 ## Part I: English Flagship Specification
 
-> **Reading contract.** Part I is the current, self-contained technical specification for `bedrock-tricore` v1.6.4. Part II is its full Chinese counterpart. Part III is an append-only archive: every V4–V13 release note, table, correction, and self-audit is preserved verbatim so that no historical claim is silently rewritten. Where an older section and this specification disagree, the newer measured result and its stated scope govern.
+> **Reading contract.** Part I is the current, self-contained technical specification for `bedrock-tricore` v1.6.5. Part II is its full Chinese counterpart. Part III is an append-only archive: every V4–V13 release note, table, correction, and self-audit is preserved verbatim so that no historical claim is silently rewritten. Where an older section and this specification disagree, the newer measured result and its stated scope govern.
 
 ### Contents of Part I
 
@@ -614,7 +620,7 @@ bedrock-tricore/
 ├── run_v13_definitive.py        # V13 resumable Delta/Hebbian/Fair/Transformer
 ├── demo_showcase.py             # one-command streaming demo, no checkpoint
 ├── requirements.txt             # torch, numpy, matplotlib
-├── pyproject.toml               # installable bedrock-tricore 1.6.4, MIT
+├── pyproject.toml               # installable bedrock-tricore 1.6.5, MIT
 ├── LICENSE                      # MIT
 ├── .gitignore                   # caches, venvs, checkpoints; keeps reports/PNGs
 ├── SPEC.md                      # original operator specification
@@ -623,7 +629,7 @@ bedrock-tricore/
 └── README.md                    # this bilingual flagship document
 ```
 
-The import package is `tricore`; the distribution name is `bedrock-tricore`. `pyproject.toml` declares `bedrock-tricore==1.6.4`, Python `>=3.10`, and runtime dependencies `torch>=2.0`, `numpy>=1.24`, `matplotlib>=3.7`.
+The import package is `tricore`; the distribution name is `bedrock-tricore`. `pyproject.toml` declares `bedrock-tricore==1.6.5`, Python `>=3.10`, and runtime dependencies `torch>=2.0`, `numpy>=1.24`, `matplotlib>=3.7`.
 
 ---
 
@@ -860,7 +866,7 @@ Bedrock-TriCore is best understood as a **controlled demonstration of a design t
 
 ## Part II: 中文旗舰技术白皮书（完整版）
 
-> **阅读契约。** 本部分是 `bedrock-tricore` v1.6.4 当前、自洽、完整的中文技术规范，与 Part I 英文旗舰版逐章对等。Part III 是只追加、不覆盖的历史档案：V4 至 V13 的每一份发布记录、表格、修正与自我审计都原样保留，任何旧结论都不会被静默改写。若旧章节与本文冲突，以更新的实测结果及其明确声明的适用范围为准。
+> **阅读契约。** 本部分是 `bedrock-tricore` v1.6.5 当前、自洽、完整的中文技术规范，与 Part I 英文旗舰版逐章对等。Part III 是只追加、不覆盖的历史档案：V4 至 V13 的每一份发布记录、表格、修正与自我审计都原样保留，任何旧结论都不会被静默改写。若旧章节与本文冲突，以更新的实测结果及其明确声明的适用范围为准。
 
 ### 本部分目录
 
@@ -1332,7 +1338,7 @@ bedrock-tricore/
 ├── run_v13_definitive.py        # V13 可续跑 Delta/Hebbian/Fair/Transformer
 ├── demo_showcase.py             # 一条命令的流式演示，无需 checkpoint
 ├── requirements.txt             # torch、numpy、matplotlib
-├── pyproject.toml               # 可安装 bedrock-tricore 1.6.4，MIT
+├── pyproject.toml               # 可安装 bedrock-tricore 1.6.5，MIT
 ├── LICENSE                      # MIT
 ├── .gitignore                   # 缓存、虚拟环境、checkpoint；保留报告/PNG
 ├── SPEC.md                      # 原始算子规范
@@ -1341,7 +1347,7 @@ bedrock-tricore/
 └── README.md                    # 本双语旗舰文档
 ```
 
-导入包名为 `tricore`，分发名为 `bedrock-tricore`。`pyproject.toml` 声明 `bedrock-tricore==1.6.4`、Python `>=3.10`，运行依赖 `torch>=2.0`、`numpy>=1.24`、`matplotlib>=3.7`。
+导入包名为 `tricore`，分发名为 `bedrock-tricore`。`pyproject.toml` 声明 `bedrock-tricore==1.6.5`、Python `>=3.10`，运行依赖 `torch>=2.0`、`numpy>=1.24`、`matplotlib>=3.7`。
 
 ---
 

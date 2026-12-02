@@ -1,6 +1,6 @@
 # TriCore V13 — Architecture Specification and Benchmark Record
 
-> **Current package release:** `bedrock-tricore` v1.6.4. This release adds stateful chunked prefill (`forward_chunked`), FP32/BF16 17 KiB state snapshots, chunked `generate()` prefill, and the official CLI. The V13 architecture and benchmark record below is unchanged and preserved.
+> **Current package release:** `bedrock-tricore` v1.6.5. Metadata-only patch: removes an unintended external affiliation suffix from author metadata and documentation. The V13 architecture and benchmark record below is unchanged and preserved.
 >
 > **Version vault:** [docs/versions/INDEX.md](https://github.com/Liangchenxu/bedrock-tricore/blob/main/docs/versions/INDEX.md)
 <!-- V13_RELEASE_SECTION -->

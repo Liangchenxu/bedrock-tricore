@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "bedrock-tricore"
-version = "1.6.4"
+version = "1.6.5"
 description = "Bedrock-TriCore: An Attention-Free, Constant-State O(1) Sequence Operator (17.00 KiB) with Causal Delta-Rule Fast Weights and Latent Multi-Hop Chaining"
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
 authors = [
-    {name = "Liang Chenxu (ASYS Tech)"}
+    {name = "Liang Chenxu"}
 ]
 keywords = ["deep-learning", "pytorch", "sequence-modeling", "fast-weights", "delta-rule", "sub-quadratic", "attention-free", "tricore", "bedrock"]
 classifiers = [
